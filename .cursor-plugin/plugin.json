@@ -1,0 +1,14 @@
+{
+  "name": "cloudcontactai",
+  "version": "1.0.0",
+  "description": "Manage contacts, send SMS and email campaigns, and review your inbox, messages and stats from Cursor. Requires a CloudContactAI account.",
+  "author": {
+    "name": "CloudContactAI",
+    "email": "support@cloudcontactai.com"
+  },
+  "homepage": "https://cloudcontactai.com",
+  "repository": "https://github.com/CloudContactAI/cloudcontactai-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["sms", "email", "messaging", "marketing", "crm", "contacts", "campaigns", "mcp"],
+  "logo": "assets/logo.png"
+}

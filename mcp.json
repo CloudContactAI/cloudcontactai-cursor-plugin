@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "cloudcontactai": {
+      "url": "https://mcp.cloudcontactai.com/mcp/v1"
+    }
+  }
+}
